@@ -1,0 +1,7 @@
+<resources>
+    <style name="Theme.FiveGoals" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">#FFF7F4EF</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+    </style>
+</resources>
